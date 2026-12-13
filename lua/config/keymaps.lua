@@ -9,9 +9,8 @@ local function jj_to_esc()
   vim.api.nvim_feedkeys(key, "i", false)
 end
 
--- jj to escape in insert mode (300ms timeout)
+-- jj to escape in insert mode (timeout configured once in options.lua)
 map("i", "jj", jj_to_esc, { desc = "Exit insert mode with jj" })
-vim.opt.timeoutlen = 300
 
 -- Quick config editing
 map("n", "<leader>rc", "<Cmd>e ~/.config/nvim/init.lua<CR>", { desc = "Edit config" })
