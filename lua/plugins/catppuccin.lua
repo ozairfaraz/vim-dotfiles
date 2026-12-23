@@ -9,6 +9,15 @@ return {
       float = {
         transparent = true,
       },
+      highlight_overrides = {
+        all = function(c)
+          return {
+            BlinkCmpDoc = { fg = c.text, bg = c.mantle },
+            BlinkCmpDocBorder = { fg = c.surface2, bg = c.mantle },
+            BlinkCmpDocSeparator = { fg = c.surface1, bg = c.mantle },
+          }
+        end,
+      },
       integrations = {
         cmp = true,
         gitsigns = true,
