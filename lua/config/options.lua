@@ -91,6 +91,6 @@ vim.opt.errorbells = false -- Disable error sounds
 vim.opt.modifiable = true -- Allow editing buffers
 
 -- Misc
-vim.opt.timeoutlen = 150 -- Time in ms to wait for mapped sequence (jj escape)
+vim.opt.timeoutlen = 200 -- Time in ms to wait for mapped sequences (jj uses better-escape's own timeout)
 vim.opt.colorcolumn = "120" -- Show column at 120 characters
 vim.opt.wildignorecase = true -- Case-insensitive tab completion in commands
